@@ -6,7 +6,7 @@ package dns
 
 // Bootstrap is the DNS RDAP bootstrap data sourced from IANA.
 //
-// Source (version: 1.0, publication date: 2026-10-28T22:00:04Z): https://data.iana.org/rdap/dns.json
+// Source (version: 1.0, publication date: 2026-12-02T20:00:03Z): https://data.iana.org/rdap/dns.json
 var Bootstrap = map[string][]string{
 	"kg": {
 		"http://rdap.cctld.kg/",
@@ -1544,6 +1544,9 @@ var Bootstrap = map[string][]string{
 	"post": {
 		"https://rdap.identitydigital.services/rdap/",
 	},
+	"pr": {
+		"https://rdap.identitydigital.services/rdap/",
+	},
 	"pro": {
 		"https://rdap.identitydigital.services/rdap/",
 	},
@@ -2417,6 +2420,9 @@ var Bootstrap = map[string][]string{
 	"george": {
 		"https://rdap.nic.george/",
 	},
+	"gf": {
+		"https://rdap.nic.gf/",
+	},
 	"gmx": {
 		"https://rdap.nic.gmx/",
 	},
@@ -2596,6 +2602,9 @@ var Bootstrap = map[string][]string{
 	},
 	"moto": {
 		"https://rdap.nic.moto/",
+	},
+	"mq": {
+		"https://rdap.nic.mq/",
 	},
 	"ms": {
 		"https://rdap.nic.ms/",
@@ -3423,9 +3432,6 @@ var Bootstrap = map[string][]string{
 		"https://rdap.teleinfo.cn/",
 	},
 	"shouji": {
-		"https://rdap.teleinfo.cn/",
-	},
-	"xihuan": {
 		"https://rdap.teleinfo.cn/",
 	},
 	"xn--vuq861b": {
